@@ -22,6 +22,12 @@
       "prettier --write"
     ]
   },
+  "overrides": {
+    "lodash": "4.18.1"
+  },
+  "resolutions": {
+    "lodash": "4.18.1"
+  },
   "dependencies": {
     "@nivo/api": "^0.74.1",
     "@nivo/bar": "^0.88.0",
